@@ -40,7 +40,7 @@ Coming soon to Steam ↓
 
 **Bio, option B (drier)**
 A pixel-art property trading game.
-22 cities. 25 pawns. Zero mercy.
+22 cities. 27 pawns. Zero mercy.
 Coming soon to Steam ↓
 
 **Bio, option C (once the Steam page is up)**
@@ -102,14 +102,14 @@ Each has an Instagram caption and a shorter one for X. Pictures are in `instagra
 ### 1. The announcement (`post-01-announce`)
 
 **Instagram**
-Forty tiles. Two dice. Zero mercy.
+Thirty-six tiles. Two dice. Zero mercy.
 
 Pixonomy is a pixel-art property trading game for 2 to 6 players: online, on your network, or one mouse passed around the couch.
 
 Coming soon to Steam. The free prototype is playable now (link in bio).
 
 **X**
-Forty tiles. Two dice. Zero mercy.
+Thirty-six tiles. Two dice. Zero mercy.
 
 Pixonomy is coming soon to Steam. The free prototype is playable today: https://intebat.itch.io/pixonomy
 
@@ -128,14 +128,14 @@ They'll forgive you. Eventually.
 ### 3. Pawns (`post-03-pawns`)
 
 **Instagram**
-25 pawns, and not one of them is for sale.
+27 pawns, and every one of them is earned by playing.
 
 Everything in Pixonomy is earned by playing: levels, achievements, games finished. Be a frog. Be a teapot. Be a skateboard with gold dice. Nobody can stop you.
 
 Which one are you?
 
 **X**
-25 pawns. 27 dice. Zero shops.
+27 pawns. 50 dice. Zero loot boxes.
 
 Be a frog. Be a teapot. Be a skateboard. Which one are you?
 
@@ -166,7 +166,7 @@ One winner. Three former friends.
 **Instagram**
 Dress for the rent you want.
 
-Pawns, dice, table cloths and titles, all unlocked by playing. There is no shop and there never will be.
+Pawns, dice, table cloths and titles, all unlocked by playing. Nothing is sold for real money, and nothing is random.
 
 ### 7. The cities (`post-07-cities`, `x/post-05-cities`)
 
@@ -196,7 +196,7 @@ Use these on their own, or over any screenshot.
 - "Just one more round" (it is 2 a.m.)
 - CPUs that trade back, and never get tired of losing to you.
 - Read out six letters. Your friends are in.
-- Four players? Play 2 v 2 and share the blame.
+- Four or six players? Play in teams and share the blame.
 - If you've ever flipped a board in anger, you already know how to play.
 - Rolled doubles three times. Went straight to the Lockup. Deserved it.
 

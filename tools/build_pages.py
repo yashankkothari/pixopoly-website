@@ -73,7 +73,7 @@ def main():
       <tr><td>Game</td><td>Pixonomy</td></tr>
       <tr><td>Genre</td><td>Board game, strategy, party</td></tr>
       <tr><td>Players</td><td>2 to 6, any mix of people and CPUs (Easy, Normal, Hard)</td></tr>
-      <tr><td>Modes</td><td>Online (Steam), on your network, hot-seat on one PC, 2 v 2 teams</td></tr>
+      <tr><td>Modes</td><td>Online (Steam), on your network, hot-seat on one PC, 2 v 2 and 3 v 3 teams, a daily challenge</td></tr>
       <tr><td>Platform</td><td>Windows PC (Steam)</td></tr>
       <tr><td>Release</td><td>Coming soon. No date announced.</td></tr>
       <tr><td>Price</td><td>To be announced</td></tr>
@@ -85,11 +85,12 @@ def main():
   <h2>One line</h2>
   <p>Buy the world. Bankrupt your friends.</p>
   <h2>One paragraph</h2>
-  <p>Pixonomy is a pixel-art property trading board game for 2 to 6 players. Roll, buy, build and bankrupt your friends online, on your network or on one PC, with ability cards, chaos events and 2 v 2 teams on top of the rules everyone already knows.</p>
+  <p>Pixonomy is a pixel-art property trading board game for 2 to 6 players. Roll, buy, build and bankrupt your friends online, on your network or on one PC, with ability cards, chaos events and teams on top of the rules everyone already knows.</p>
   <h2>The long version</h2>
   <p>Pixonomy takes the property trading board game everyone knows and rebuilds it as a fast, readable pixel-art game. The core is familiar: roll the dice, buy what you land on, complete colour sets, build houses and hotels, and collect rent until everyone else is broke. Properties you pass on go to auction, and anything can be traded.</p>
-  <p>On top of that sits a sheet of house rules. Ability cards let you roll again, block a rent payment, halve a rival's income or take a house off their property. Chaos Mode draws a table-wide event every round, from market crashes to earthquakes. Four players can split into two teams that share colour sets and bail each other out.</p>
-  <p>The table itself changes as you play: a town fills in around the board, a skyline rises as day turns to night, or a space station is assembled module by module. Pawns, dice, table cloths and titles unlock through play, levels and 54 achievements. There is no shop.</p>
+  <p>On top of that sits a sheet of house rules. Ability cards let you roll again, block a rent payment, halve a rival's income or take a house off their property. Chaos Mode draws a table-wide event every round, from market crashes to earthquakes. Four or six players can split into two teams that share colour sets and bail each other out. Every twist is a switch: turn them all off and it's the classic.</p>
+  <p>The board tilts up off the table, and the table changes as you play: a town fills in around the board, a skyline lights up as day turns to night, or a space station is assembled module by module. There are four boards to tour, twelve tables to play on, and CREATE, a board editor for making and sharing your own.</p>
+  <p>Everything is earned by playing: 50 levels, monthly seasons, a daily challenge with a friends leaderboard and 64 achievements unlock pawns, dice, table cloths and titles. Coins earned in games buy extra cosmetics in the in-game shop. Nothing is sold for real money and nothing is random.</p>
 
   <h2>Features</h2>
   <ul>
@@ -97,10 +98,11 @@ def main():
     <li>Online play through Steam with friend invites and six-letter codes</li>
     <li>Network play that works without Steam, and hot-seat play on one PC</li>
     <li>CPU players in three difficulties that trade, bid and build</li>
-    <li>House rules: ability cards, Chaos Mode, 2 v 2 teams, landmarks, Sudden Death, extra ways to win</li>
-    <li>Two boards: World Tour (22 cities) and Orbit</li>
-    <li>Five tables that change over the course of a game</li>
-    <li>25 pawns, 27 dice, 27 table cloths, 20 felt patterns and 54 achievements</li>
+    <li>House rules: ability cards, Chaos Mode, 2 v 2 and 3 v 3 teams, secret missions, underdog rules, landmarks, Sudden Death, extra ways to win</li>
+    <li>Four boards: World Tour, Coast to Coast, Euro Trip and Orbit, plus CREATE, a board editor with shareable packs</li>
+    <li>Twelve tables that change over the course of a game, and a flat or tilted view of the board</li>
+    <li>27 pawns, 50 dice, 46 table cloths, 26 felt patterns, 39 titles and 64 achievements</li>
+    <li>A daily challenge, monthly seasons, replays with GIF clips, rematch twists and betting once you're out</li>
     <li>Controller support</li>
   </ul>
 

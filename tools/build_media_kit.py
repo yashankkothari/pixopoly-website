@@ -236,7 +236,7 @@ def pawns_post(size, name):
         cy = top + (i // cols) * (p.height + 26) + p.height // 2
         d.rectangle((cx - p.width // 2 + 10, cy + p.height // 2 - 6, cx + p.width // 2 - 2, cy + p.height // 2 + 6), fill=(26, 92, 89))
         paste_center(img, p, cx, cy)
-    tag(img, (60, 50), "25 PAWNS. 27 DICE. ZERO SHOPS.", 32, GOLD)
+    tag(img, (60, 50), "27 PAWNS. 50 DICE. ZERO LOOT BOXES.", 32, GOLD)
     block(d, (60, 130), "Be a frog. Be a teapot. Be a skateboard.", 64 if not wide else 64, w - 120)
     footer(img, "EVERYTHING IS EARNED BY PLAYING")
     img.convert("RGB").save(os.path.join(OUT, name))
@@ -574,7 +574,7 @@ def main():
     toronto(tall, "instagram/post-02-toronto.png")
     pawns_post(tall, "instagram/post-03-pawns.png")
     chaos(tall, "instagram/post-04-chaos.png")
-    screenshot_post(sq, "instagram/post-05-board.png", "board_table", "FORTY TILES. TWO DICE.", "One winner. Three former friends.")
+    screenshot_post(sq, "instagram/post-05-board.png", "board_table", "36 TILES. TWO DICE.", "One winner. Three former friends.")
     screenshot_post(sq, "instagram/post-06-locker.png", "locker", "THE LOCKER", "Dress for the rent you want.")
     story_announce(story, "instagram/story-01-announce.png")
     rules_story(story, "instagram/story-02-house-rules.png")
