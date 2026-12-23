@@ -7,7 +7,10 @@ import os
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def head(title, desc):
+URL = "https://pixopoly-website.vercel.app"
+
+
+def head(title, desc, path):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -15,6 +18,12 @@ def head(title, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{URL}{path}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{URL}{path}">
+<meta property="og:image" content="{URL}/assets/px/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#171a2e">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
@@ -40,8 +49,9 @@ FOOT = """
     <a href="/">Home</a>
     <a href="/presskit">Press kit</a>
     <a href="/privacy">Privacy</a>
+    <a href="https://www.waekaylabs.dev/">WaekayLabs</a>
   </nav>
-  <small>&copy; <span id="year">2026</span> Pixonomy. Pixonomy is an independent game. It is not affiliated with, sponsored by or endorsed by Hasbro or the MONOPOLY brand. Steam and the Steam logo are trademarks of Valve Corporation.</small>
+  <small>&copy; <span id="year">2026</span> Pixonomy. Pixonomy is made by WaekayLabs. It is not affiliated with, sponsored by or endorsed by Hasbro or the MONOPOLY brand. Steam and the Steam logo are trademarks of Valve Corporation.</small>
 </footer>
 <script src="/js/main.js" defer></script>
 </body>
@@ -61,7 +71,7 @@ def main():
         f'    <a class="shot" href="/assets/shots/{s}.webp" download>'
         f'<img src="/assets/shots/{s}_s.webp" alt="Screenshot: {s.replace("_", " ")}" width="960" height="540" loading="lazy"></a>'
         for s in SHOTS)
-    write("presskit.html", head("Pixonomy press kit", "Facts, descriptions, screenshots and art for writing about Pixonomy.") + f"""
+    write("presskit.html", head("Pixonomy press kit", "Facts, descriptions, screenshots and art for writing about Pixonomy.", "/presskit") + f"""
 <main class="page">
   <h1>Press kit</h1>
   <p>Everything you need to write about Pixonomy. Use any of it. Screenshots are 1920 x 1080; click one to download it.</p>
@@ -115,7 +125,7 @@ def main():
 </main>
 """ + FOOT)
 
-    write("privacy.html", head("Pixonomy privacy", "What this website and the game do with your data: very little.") + """
+    write("privacy.html", head("Pixonomy privacy", "What this website and the game do with your data: very little.", "/privacy") + """
 <main class="page">
   <h1>Privacy</h1>
   <p>Last updated: 7 October 2026.</p>
@@ -131,7 +141,7 @@ def main():
 </main>
 """ + FOOT)
 
-    write("404.html", head("Pixonomy: nothing here", "This page doesn't exist.") + """
+    write("404.html", head("Pixonomy: nothing here", "This page doesn't exist.", "/404") + """
 <main class="page" style="justify-items:center;text-align:center">
   <img src="/assets/img/die_1.png" alt="" width="134" height="134">
   <h1>You rolled a one.</h1>
